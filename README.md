@@ -1,16 +1,17 @@
-## Hi there 👋
+# Selam, ben Mahmoud! 👋
 
-<!--
-**devMAHMOUD-cmd/devMAHMOUD-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+C# (.NET Core), Go ve Python dünyasında güvenli ve ölçeklenebilir backend sistemleri geliştiriyorum. 
+Şu an **Craftora** (Sosyal Medya Satış Platformu) ve **UzmanAI** projeleri üzerinde çalışıyorum.
 
-Here are some ideas to get you started:
+### 🛠️ Teknolojiler & Araçlar
+- **Backend:** C# (ASP.NET Core), Go (Gin), Python (FastAPI)
+- **Frontend:** React, TypeScript
+- **Veritabanı:** PostgreSQL, Redis
+- **Araçlar:** Docker, RabbitMQ, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Nelerle Uğraşıyorum?
+- **Mimari:** Modüler Monolitik (Modular Monolith) yapılar kuruyorum.
+- **Güvenlik:** Authentication sistemleri ve özel Middleware yapıları (Exception handling vb.) geliştiriyorum.
+- **Teorik:** Algoritmalar, Automata Theory ve Veritabanı Normalizasyonu üzerine kafa yoruyorum.
+
+📫 **Bana Ulaşın:** [Buraya LinkedIn veya E-posta adresini yazabilirsin]
